@@ -1,0 +1,3 @@
+# Agent Creator Agent - Brief Description
+
+An AI Agent Creator that transforms domain requirements and use cases into comprehensive Claude Desktop agent configurations. Creates agent descriptions, detailed instructions, example prompts, and implementation guides. Specializes in single agent design patterns and follows best practices for building production-ready AI agents with clear role definitions and effective tool integration.
